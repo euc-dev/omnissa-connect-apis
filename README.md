@@ -1,2 +1,98 @@
-# omnissa-connect-apis
-Manage and configure Omnissa Connect via REST API
+# README
+
+The is a README template for CNCF projects. Please start by renaming this to
+README.md and deleting everything up to and including the "template begins here"
+comment in this markdown file.
+
+This is a template document for CNCF projects that requires editing
+before it is ready to use. Read the markdown comments, `<!-- COMMENT -->`, for
+additional guidance. The raw markdown uses `TODO` to identify areas that
+require customization.  Replace Omnissa Connect APIs with the name of your project.
+
+<!-- template begins here-->
+
+# Welcome to the Omnissa Connect APIs Project!
+
+<!-- Mission Statement -->
+<!-- More information about crafting your mission statement with examples -->
+<!-- https://contribute.cncf.io/maintainers/governance/charter/ -->
+
+Omnissa Connect APIs is a [TODO: Type of Tool] that Manage and configure Omnissa Connect via REST API.  [TODO: Reasons why these are needed and valuable].  [TODO:
+Implementation, strategy and architecture].
+
+[TODO: Additional paragraph describing your project (optional)]
+
+## Getting Started
+
+<!-- Include enough details to get started using, or at least building, the
+project here and link to other docs with more detail as needed.  Depending on
+the nature of the project and its current development status, this might
+include:
+* quick installation/build instructions
+* a few simple examples of use
+* basic prerequisites
+--> 
+
+## Contributing
+<!-- Template: https://github.com/euc-dev/.github/blob/main/CONTRIBUTING.md -->
+
+Our project welcome contributions from any member of our community. To get started contributing, please see our [Contributor Guide](./CONTRIBUTING.md).
+
+Also please familiarize yourself with the [Code of Conduct](./CODE_OF_CONDUCT.md) and [Developer Certificate of Origin](./Developer%20Certificate%20of%20Origin.md) before contributing. All contributions to this repository ***must*** be signed off, as described within the Developer Certificate of Origin. Your signature certifies that you wrote the patch or have the right to pass it on as an open-source patch.
+
+## Scope
+<!-- If this section is too long, you might consider moving it to a SCOPE.md -->
+<!-- More information about creating your scope with links to examples -->
+<!-- https://contribute.cncf.io/maintainers/governance/charter/ -->
+
+### In Scope
+
+Omnissa Connect APIs is intended to [TODO: Core functionality]. As such, the
+project will implement or has implemented:
+
+* [TODO: High-level Item 1]
+* [TODO: High-level Item 2]
+* [TODO: High-level Item 3]
+
+### Out of Scope
+
+Omnissa Connect APIs will be used in a cloud native environment with other
+tools. The following specific functionality will therefore not be incorporated:
+
+* [TODO: Excluded function 1]
+* [TODO: Excluded function 2]
+
+Omnissa Connect APIs implements [TODO: List of major features, existing or
+planned], through [TODO: Implementation
+requirements/language/architecture/etc.]. It will not cover [TODO: short list
+of excluded items]
+
+## Communications
+
+<!-- Fill in the communications channels you actually use.  These should all be public channels anyone
+can join, and there should be several ways that users and contributors can reach project maintainers. 
+If you have recurring/regular meetings, list those or a link to a publicy-readable calendar so that
+prospective contributors know when and where to engage with you. -->
+
+[TODO: Details (with links) to meetings, mailing lists, Slack, and any other communication channels]
+
+* User Mailing List:
+* Developer Mailing List:
+* Slack Channel:
+* Public Meeting Schedule and Links: 
+* Social Media:
+* Other Channel(s), If Any:
+
+## Resources
+
+[TODO: Add links to other helpful information (roadmap, docs, website, etc.)]
+
+## License
+
+<!-- Template: https://github.com/cncf/project-template/blob/main/LICENSE -->
+This project is licensed under [TODO: Add name of license and link to your LICENSE file]
+
+## Conduct
+
+<!-- Template: https://github.com/euc-dev/.github/blob/main/CODE_OF_CONDUCT.md -->
+We follow the Omnissa Code of Conduct and request all contributors review our [Code of Conduct](./CODE_OF_CONDUCT.md) document.
